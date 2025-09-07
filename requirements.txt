@@ -1,0 +1,17 @@
+langchain>=0.2.12
+langgraph>=0.2.21
+langchain-community>=0.2.11
+langchain-openai>=0.1.21
+fastapi>=0.112.0
+uvicorn[standard]>=0.30.0
+redis>=5.0.4
+pymongo>=4.7.2
+python-dotenv>=1.0.1
+duckduckgo-search>=6.1.5
+faiss-cpu>=1.8.0
+pydantic>=2.8.2
+numpy>=1.26.4
+scipy>=1.13.1
+tenacity>=8.2.3
+tiktoken>=0.7.0
+pypdf>=4.3.1
